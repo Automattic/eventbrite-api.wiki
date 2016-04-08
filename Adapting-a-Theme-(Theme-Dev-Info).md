@@ -1,4 +1,22 @@
-= I'm a theme developer; how can I make my theme Eventbrite-optimized? =
+## I'm a theme developer; how can I make my theme Eventbrite-optimized? ##
+
+***
+
+
+**Quick route:**
+
+Add this to functions.php:
+
+    add_theme_support( 'eventbrite' );
+
+Then add these files to your theme and customise the content with these handy [[functions]] :
+
+/eventbrite/eventbrite-index.php
+/eventbrite/eventbrite-single.php
+
+
+***
+
 
 Assuming your theme is based on [Underscores](http://underscores.me/), most of the work is already done for you. Just load the theme, and compare your markup to that of the plugin's [included templates](https://github.com/Automattic/eventbrite-api/tree/master/tmpl). Make your own copies, adjusting the markup as needed, and then assign your templates in an `add_theme_support` call. Most themes can be done in under ten minutes. More details can be found at the [Eventbrite API GitHub repo](https://github.com/Automattic/eventbrite-api/).
 
