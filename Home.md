@@ -1,5 +1,7 @@
 #Howdy, Welcome to the eventbrite-api wiki!#
 
+Much of this information is available prettier on [the github page](http://automattic.github.io/eventbrite-api/) but here it's a ttempted to be broken down into bite sized "thats what i was looking for" chunks.
+
 ***
 
 > Pretty much Just copying info from readme.md and readme.txt as there's extra different bits in each, collating > in wiki format seemed easier to find the relevant content, links will go live as i make pages. I will add any > tips/gotchas as i implement this myself
