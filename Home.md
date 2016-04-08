@@ -17,5 +17,5 @@
  + [[Changelog (not auto updating) @ 1.0.10   October 7, 2015]]
 
 ## Developer Reading Material##
- + [[Adapting a Theme (Theme Dev Info)]]
- 
+ + [[Adapting a Theme (Theme Dev Info)]] (Added a quick tip)
+ + [[Template Tags, Helper Functions and Filters|functions]]
