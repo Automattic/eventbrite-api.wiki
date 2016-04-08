@@ -12,5 +12,6 @@ Just copying info from readme.md and readme.txt as they're different, collating 
 
 The Usefulness:
 
- + [Themes with built in Support]
- + [FAQ]
+ + [[Themes with built in Support]]
+ + [[Adapting a Theme (Theme Dev Info)]]
+ + [[More Keyring Instructions|Location of more detailed instructions for Keyring and getting connected to Eventbrite:]]
