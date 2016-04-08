@@ -14,7 +14,7 @@
 ## Other Usefulness:##
 
  + [[Themes with built in Support]]
- + [[Changelog (not auto updating)]]
+ + [[Changelog (not auto updating) @ 1.0.10 October 7, 2015]]
 
 ## Developer Reading Material##
  + [[Adapting a Theme (Theme Dev Info)]]
